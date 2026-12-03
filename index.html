@@ -1,0 +1,668 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Inicio y ruta del curso — AulaEmprende (Web)</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config" data-stitch-original-src="0033a443ddd77bae===../../tailwind.config.js">
+      /** @type {import('tailwindcss').Config} */
+      globalThis.tailwind = globalThis.tailwind || {};
+      globalThis.tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              success: "#1B6E4B",
+              "on-success": "#FFFFFF",
+              "success-container": "#D3F4E3",
+              "on-success-container": "#0B3D28",
+              warning: "#9A5B13",
+              "on-warning": "#FFFFFF",
+              "warning-container": "#FCEAD2",
+              "on-warning-container": "#4D2B04",
+              "light-primary": "#003B42",
+              "light-on-primary": "#FFFFFF",
+              "light-primary-container": "#14535B",
+              "light-on-primary-container": "#FFFFFF",
+              "light-secondary": "#4E6265",
+              "light-on-secondary": "#FFFFFF",
+              "light-secondary-container": "#D0E7EA",
+              "light-on-secondary-container": "#1E3235",
+              "light-tertiary": "#7A4419",
+              "light-on-tertiary": "#FFFFFF",
+              "light-tertiary-container": "#FFEDE3",
+              "light-on-tertiary-container": "#4B2805",
+              "light-error": "#BA1A1A",
+              "light-on-error": "#FFFFFF",
+              "light-error-container": "#FFDAD6",
+              "light-on-error-container": "#93000A",
+              "light-background": "#F8F9FA",
+              "light-on-background": "#191C1D",
+              "light-surface": "#F8F9FA",
+              "light-surface-dim": "#D9DADA",
+              "light-surface-bright": "#FFFFFF",
+              "light-surface-container-lowest": "#FFFFFF",
+              "light-surface-container-low": "#F2F4F4",
+              "light-surface-container": "#EDEEEE",
+              "light-surface-container-high": "#E7E8E8",
+              "light-surface-container-highest": "#E1E3E3",
+              "light-on-surface": "#191C1D",
+              "light-surface-variant": "#DBE4E6",
+              "light-on-surface-variant": "#40484A",
+              "light-outline": "#70797A",
+              "light-outline-variant": "#BFC8CA",
+              "light-inverse-surface": "#2E3131",
+              "light-inverse-on-surface": "#F0F1F1",
+              "light-inverse-primary": "#97D0D9",
+            },
+            borderRadius: {
+              sm: "4px",
+              DEFAULT: "8px",
+              md: "12px",
+              lg: "16px",
+              full: "9999px",
+            },
+            spacing: {
+              "gutter-xs": "4px",
+              "gutter-sm": "8px",
+              "gutter-md": "16px",
+              "gutter-lg": "24px",
+              "gutter-xl": "32px",
+              section: "48px",
+              "page-margin": "24px",
+            },
+            fontFamily: {
+              display: ['"Crimson Pro"', "sans-serif"],
+              headline: ['"Crimson Pro"', "sans-serif"],
+              title: ['"Lato"', "sans-serif"],
+              body: ['"Lato"', "sans-serif"],
+              label: ['"Lato"', "sans-serif"],
+              mono: ['"Source Code Pro"', "monospace"],
+            },
+            fontSize: {
+              "display-lg": ["40px", { lineHeight: "46px", letterSpacing: "-0.5px", fontWeight: "700" }],
+              "display-lg-mobile": ["30px", { lineHeight: "36px", letterSpacing: "-0.25px", fontWeight: "700" }],
+              "headline-lg": ["28px", { lineHeight: "34px", letterSpacing: "-0.25px", fontWeight: "600" }],
+              "headline-md": ["22px", { lineHeight: "28px", letterSpacing: "0px", fontWeight: "600" }],
+              "title-lg": ["18px", { lineHeight: "24px", letterSpacing: "0px", fontWeight: "700" }],
+              "title-md": ["16px", { lineHeight: "22px", letterSpacing: "0px", fontWeight: "700" }],
+              "body-lg": ["16px", { lineHeight: "24px", letterSpacing: "0px", fontWeight: "400" }],
+              "body-md": ["14px", { lineHeight: "21px", letterSpacing: "0px", fontWeight: "400" }],
+              "label-lg": ["14px", { lineHeight: "20px", letterSpacing: "0.1px", fontWeight: "700" }],
+              "label-md": ["12px", { lineHeight: "16px", letterSpacing: "0.25px", fontWeight: "700" }],
+              "label-sm": ["11px", { lineHeight: "14px", letterSpacing: "0.25px", fontWeight: "600" }],
+              "mono-md": ["13px", { lineHeight: "18px", letterSpacing: "0px", fontWeight: "500" }],
+            },
+            transitionDuration: {
+              "state-change": "120ms",
+              "surface-enter": "220ms",
+              "surface-exit": "150ms",
+            },
+            transitionDelay: {
+              "state-change": "0ms",
+              "surface-enter": "0ms",
+              "surface-exit": "0ms",
+            },
+            transitionTimingFunction: {
+              "state-change": "ease-out",
+              "surface-enter": "cubic-bezier(0.2, 0, 0, 1)",
+              "surface-exit": "cubic-bezier(0.3, 0, 1, 1)",
+            },
+          },
+        },
+      };
+      if (typeof module !== "undefined") module.exports = globalThis.tailwind.config;
+    </script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@600;700&amp;family=Lato:wght@400;600;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block"
+      rel="stylesheet"
+    />
+    <style>
+      .material-symbols-outlined,
+      .material-symbols-rounded,
+      .material-symbols-sharp,
+      .material-icons {
+        display: inline-block;
+        width: 1em;
+        height: 1em;
+        line-height: 1 !important;
+        box-sizing: content-box;
+        overflow: hidden;
+        white-space: nowrap;
+        direction: ltr;
+        vertical-align: middle;
+      }
+    </style>
+  </head>
+  <body class="bg-light-surface text-light-on-surface font-body antialiased">
+    <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <!-- Barra superior del estudio docente -->
+      <header class="sticky top-0 z-30 bg-light-surface-container-lowest border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+          <div class="flex items-center gap-gutter-md">
+            <div
+              class="w-10 h-10 rounded-DEFAULT bg-light-primary text-light-on-primary flex items-center justify-center"
+            >
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">school</span>
+            </div>
+            <div class="flex flex-col">
+              <span class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg"
+                >AulaEmprende</span
+              >
+              <span
+                class="hidden sm:block font-body text-label-md text-light-on-surface-variant"
+                data-design-text-token="label-md"
+                >Diseño instruccional</span
+              >
+            </div>
+          </div>
+
+          <nav aria-label="Navegación principal" class="hidden md:flex items-center gap-gutter-lg">
+            <a
+              href="../course-studio-desktop/InicioYRutaDelCursoDesktop.html"
+              class="font-label text-label-lg text-light-primary border-b-2 border-light-primary py-gutter-xs"
+              data-design-text-token="label-lg"
+              >Ruta del curso</a
+            >
+            <a
+              href="./tema-uno.html"
+              class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface py-gutter-xs transition-colors duration-state-change"
+              data-design-text-token="label-lg"
+              >Tema 1</a
+            >
+            <a
+              href="./tema-dos.html"
+              class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface py-gutter-xs transition-colors duration-state-change"
+              data-design-text-token="label-lg"
+              >Tema 2</a
+            >
+            <a
+              href="../evaluacion-desktop/EvaluacionYPublicacionDesktop.html"
+              class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface py-gutter-xs transition-colors duration-state-change"
+              data-design-text-token="label-lg"
+              >Evaluación</a
+            >
+          </nav>
+
+          <div class="flex items-center gap-gutter-sm shrink-0">
+            <!-- COMPONENT: badge-success -->
+
+            <!-- COMPONENT: button-secondary -->
+
+            <!-- COMPONENT: button-primary -->
+          </div>
+        </div>
+      </header>
+
+      <!-- Contenido principal -->
+      <main class="flex-1 max-w-7xl w-full mx-auto px-gutter-lg py-gutter-xl flex flex-col gap-gutter-xl">
+        <!-- Cabecera editorial del curso -->
+        <section
+          class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center"
+        >
+          <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+            <div class="flex flex-wrap items-center gap-gutter-sm">
+              <span
+                class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-md"
+                data-design-text-token="label-md"
+                >Especialización en Pedagogía</span
+              >
+              <span
+                class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-tertiary-container text-light-on-tertiary-container font-label text-label-md"
+                data-design-text-token="label-md"
+                >Aprendizaje basado en proyectos</span
+              >
+            </div>
+
+            <h1
+              class="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance"
+              data-design-text-token="display-lg"
+            >
+              Emprendimiento docente
+            </h1>
+
+            <p
+              class="font-body text-body-lg text-light-on-surface-variant text-pretty max-w-prose"
+              data-design-text-token="body-lg"
+            >
+              Curso virtual 100 % autónomo para que docentes en ejercicio transformen necesidades reales del aula en un
+              modelo de negocio y un producto mínimo viable validado con usuarios.
+            </p>
+
+            <div class="grid grid-cols-3 gap-gutter-md pt-gutter-sm border-t border-light-outline-variant">
+              <div class="flex flex-col gap-gutter-xs">
+                <span
+                  class="font-mono text-headline-md text-light-primary tabular-nums"
+                  data-design-text-token="headline-md"
+                  >20 h</span
+                >
+                <span class="font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md"
+                  >Fase actual (de 48 h)</span
+                >
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <span
+                  class="font-mono text-headline-md text-light-primary tabular-nums"
+                  data-design-text-token="headline-md"
+                  >40 %</span
+                >
+                <span class="font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md"
+                  >Foros académicos</span
+                >
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <span
+                  class="font-mono text-headline-md text-light-primary tabular-nums"
+                  data-design-text-token="headline-md"
+                  >60 %</span
+                >
+                <span class="font-body text-label-md text-light-on-surface-variant" data-design-text-token="label-md"
+                  >Actividades y rúbricas</span
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5">
+            <img
+              src="https://lh3.googleusercontent.com/aida/ALJJyrAmesEZ8K89Px_kMLAtj1vW2OosWGdAIzhY2cebYO_AOAWdk1RjJExRVGt7vc8Le-4qVoEqPhAv6fHsx3dtaDbgXMOzHpMoItTa4M23GPjMtWgjDZEg8YKhiEjccSIRJ9NxbPzi6j9Ukrljnd-32ALTgPJG6RGdgphVi_HTkd8Nc7uMUbXJ-u-iJ9wRU5X0M8TOLZTTnPqIpzBYZ2ryV1qwi1YHr4Sp1cCNB5Peo8SNqLsODhIEWOJdzGPkCZgCPA4"
+              alt="Profesor emprendiendo y diseñando un proyecto educativo innovador en el aula"
+              class="w-full h-64 object-cover rounded-md border border-light-outline-variant"
+              data-stitch-original-src="c7308ec32d12dc29===../../images/profesor_emprendiendo.jpg"
+            />
+          </div>
+        </section>
+
+        <!-- Pestañas del estudio -->
+        <!-- COMPONENT: tabs-horizontal -->
+        <div
+          data-component-id="tabs-horizontal"
+          data-component-type="tabs"
+          data-component-variant="horizontal"
+          class="w-full flex flex-col gap-gutter-lg"
+        >
+          <div
+            role="tablist"
+            aria-label="Secciones del curso"
+            class="flex items-center gap-gutter-xl border-b border-light-outline-variant overflow-x-auto"
+          >
+            <button
+              role="tab"
+              id="tab-ruta"
+              aria-selected="true"
+              aria-controls="panel-ruta"
+              tabindex="0"
+              class="pb-gutter-sm border-b-2 border-light-primary text-light-primary whitespace-nowrap transition-colors duration-state-change"
+            >
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Ruta del curso</span>
+            </button>
+          </div>
+
+          <!-- Panel 1: Ruta del curso -->
+          <div
+            role="tabpanel"
+            id="panel-ruta"
+            aria-labelledby="tab-ruta"
+            tabindex="0"
+            class="flex flex-col gap-gutter-lg"
+          >
+            <!-- Módulos del curso -->
+            <div class="flex flex-col gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-xs">
+                <h2 class="font-headline text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">
+                  Módulos temáticos
+                </h2>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                  Configura y previsualiza los dos temas definidos en el diseño instruccional del curso.
+                </p>
+              </div>
+
+              <!-- Lista de módulos -->
+              <div id="modules-list" class="flex flex-col gap-gutter-lg">
+                <!-- Tema 1 -->
+                <!-- COMPONENT: card-action -->
+                <article
+                  data-component-id="card-action"
+                  data-component-type="card"
+                  data-component-variant="action"
+                  class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md"
+                >
+                  <header class="flex flex-wrap items-start justify-between gap-gutter-sm">
+                    <div class="flex flex-col gap-gutter-xs max-w-prose">
+                      <span class="font-label text-label-md text-light-tertiary" data-design-text-token="label-md"
+                        >Módulo 1 · Proyecto: Modelo de negocio</span
+                      >
+                      <h3
+                        class="font-headline text-headline-md text-light-on-surface"
+                        data-design-text-token="headline-md"
+                      >
+                        Tema 1. Mentalidad y cultura emprendedora docente
+                      </h3>
+                      <p
+                        class="font-body text-body-md text-light-on-surface-variant text-pretty"
+                        data-design-text-token="body-md"
+                      >
+                        Comprende el emprendimiento como práctica de creación de valor e intraemprendimiento dentro de
+                        la institución educativa.
+                      </p>
+                    </div>
+                    <div class="flex items-center gap-gutter-xs">
+                      <span
+                        class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-tertiary-container text-light-on-tertiary-container font-mono text-label-md tabular-nums"
+                        data-design-text-token="label-md"
+                        >10 h</span
+                      >
+                      <span
+                        class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-success-container text-on-success-container font-label text-label-md"
+                        data-design-text-token="label-md"
+                        >Completo</span
+                      >
+                    </div>
+                  </header>
+
+                  <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-sm">
+                    <div
+                      class="rounded-DEFAULT bg-light-surface-container-low p-gutter-md flex items-center gap-gutter-sm"
+                    >
+                      <span class="material-symbols-outlined text-light-primary text-title-lg" aria-hidden="true"
+                        >play_circle</span
+                      >
+                      <div class="flex flex-col">
+                        <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg"
+                          >Presentación y video</span
+                        >
+                        <span
+                          class="font-body text-label-md text-light-on-surface-variant tabular-nums"
+                          data-design-text-token="label-md"
+                          >Emprender en la escuela (2:42 min) · 1 h</span
+                        >
+                      </div>
+                    </div>
+
+                    <div
+                      class="rounded-DEFAULT bg-light-surface-container-low p-gutter-md flex items-center gap-gutter-sm"
+                    >
+                      <span class="material-symbols-outlined text-light-primary text-title-lg" aria-hidden="true"
+                        >menu_book</span
+                      >
+                      <div class="flex flex-col">
+                        <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg"
+                          >Material bibliográfico</span
+                        >
+                        <span
+                          class="font-body text-label-md text-light-on-surface-variant tabular-nums"
+                          data-design-text-token="label-md"
+                          >5 lecturas APA 7 (2021–2026) · 5 h</span
+                        >
+                      </div>
+                    </div>
+
+                    <div
+                      class="rounded-DEFAULT bg-light-surface-container-low p-gutter-md flex items-center gap-gutter-sm"
+                    >
+                      <span class="material-symbols-outlined text-light-primary text-title-lg" aria-hidden="true"
+                        >forum</span
+                      >
+                      <div class="flex flex-col">
+                        <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg"
+                          >Foro académico</span
+                        >
+                        <span
+                          class="font-body text-label-md text-light-on-surface-variant tabular-nums"
+                          data-design-text-token="label-md"
+                          >Enfoque sobre, para o a través · 2 h (20 %)</span
+                        >
+                      </div>
+                    </div>
+
+                    <div
+                      class="rounded-DEFAULT bg-light-surface-container-low p-gutter-md flex items-center gap-gutter-sm"
+                    >
+                      <span class="material-symbols-outlined text-light-primary text-title-lg" aria-hidden="true"
+                        >quiz</span
+                      >
+                      <div class="flex flex-col">
+                        <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg"
+                          >Cuestionario Blooket</span
+                        >
+                        <span
+                          class="font-body text-label-md text-light-on-surface-variant tabular-nums"
+                          data-design-text-token="label-md"
+                          >10 preguntas de verificación</span
+                        >
+                      </div>
+                    </div>
+                  </div>
+
+                  <div
+                    class="rounded-DEFAULT bg-light-secondary-container p-gutter-md flex flex-wrap items-center justify-between gap-gutter-sm"
+                  >
+                    <div class="flex items-center gap-gutter-sm">
+                      <span
+                        class="material-symbols-outlined text-light-on-secondary-container text-title-lg"
+                        aria-hidden="true"
+                        >dashboard_customize</span
+                      >
+                      <div class="flex flex-col">
+                        <span
+                          class="font-label text-label-lg text-light-on-secondary-container"
+                          data-design-text-token="label-lg"
+                          >Actividad: Lean Canvas interactivo en Genially</span
+                        >
+                        <span
+                          class="font-body text-label-md text-light-on-secondary-container tabular-nums"
+                          data-design-text-token="label-md"
+                          >9 bloques con audio o video propio · Coevaluación 25 pts (30 %)</span
+                        >
+                      </div>
+                    </div>
+                  </div>
+
+                  <footer
+                    class="flex flex-wrap items-center justify-end gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant"
+                  >
+                    <a
+                      href="./tema-uno.html"
+                      class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm min-h-10 rounded-DEFAULT border border-light-outline-variant bg-light-surface-container-lowest text-light-primary hover:bg-light-secondary-container transition-colors duration-state-change"
+                    >
+                      <span class="font-label text-label-lg" data-design-text-token="label-lg"
+                        >Ir al Tema 1: Mentalidad emprendedora</span
+                      >
+                      <span class="material-symbols-outlined text-body-lg" aria-hidden="true">arrow_forward</span>
+                    </a>
+                  </footer>
+                </article>
+
+                <!-- Tema 2 -->
+                <!-- COMPONENT: card-action -->
+                <article
+                  data-component-id="card-action"
+                  data-component-type="card"
+                  data-component-variant="action"
+                  class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md"
+                >
+                  <header class="flex flex-wrap items-start justify-between gap-gutter-sm">
+                    <div class="flex flex-col gap-gutter-xs max-w-prose">
+                      <span class="font-label text-label-md text-light-tertiary" data-design-text-token="label-md"
+                        >Módulo 2 · Proyecto: Producto mínimo viable</span
+                      >
+                      <h3
+                        class="font-headline text-headline-md text-light-on-surface"
+                        data-design-text-token="headline-md"
+                      >
+                        Tema 2. Identificación de oportunidades y validación de ideas
+                      </h3>
+                      <p
+                        class="font-body text-body-md text-light-on-surface-variant text-pretty"
+                        data-design-text-token="body-md"
+                      >
+                        Aplica Design Thinking y Lean Startup para comprobar hipótesis con estudiantes, colegas o
+                        familias reales.
+                      </p>
+                    </div>
+                    <div class="flex items-center gap-gutter-xs">
+                      <span
+                        class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-tertiary-container text-light-on-tertiary-container font-mono text-label-md tabular-nums"
+                        data-design-text-token="label-md"
+                        >10 h</span
+                      >
+                      <span
+                        class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-success-container text-on-success-container font-label text-label-md"
+                        data-design-text-token="label-md"
+                        >Completo</span
+                      >
+                    </div>
+                  </header>
+
+                  <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-sm">
+                    <div
+                      class="rounded-DEFAULT bg-light-surface-container-low p-gutter-md flex items-center gap-gutter-sm"
+                    >
+                      <span class="material-symbols-outlined text-light-primary text-title-lg" aria-hidden="true"
+                        >play_circle</span
+                      >
+                      <div class="flex flex-col">
+                        <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg"
+                          >Presentación y video</span
+                        >
+                        <span
+                          class="font-body text-label-md text-light-on-surface-variant tabular-nums"
+                          data-design-text-token="label-md"
+                          >Prototipar para aprender (2:28 min) · 1 h</span
+                        >
+                      </div>
+                    </div>
+
+                    <div
+                      class="rounded-DEFAULT bg-light-surface-container-low p-gutter-md flex items-center gap-gutter-sm"
+                    >
+                      <span class="material-symbols-outlined text-light-primary text-title-lg" aria-hidden="true"
+                        >menu_book</span
+                      >
+                      <div class="flex flex-col">
+                        <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg"
+                          >Material bibliográfico</span
+                        >
+                        <span
+                          class="font-body text-label-md text-light-on-surface-variant tabular-nums"
+                          data-design-text-token="label-md"
+                          >4 lecturas APA 7 (2021–2025) · 5 h</span
+                        >
+                      </div>
+                    </div>
+
+                    <div
+                      class="rounded-DEFAULT bg-light-surface-container-low p-gutter-md flex items-center gap-gutter-sm"
+                    >
+                      <span class="material-symbols-outlined text-light-primary text-title-lg" aria-hidden="true"
+                        >forum</span
+                      >
+                      <div class="flex flex-col">
+                        <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg"
+                          >Foro académico</span
+                        >
+                        <span
+                          class="font-body text-label-md text-light-on-surface-variant tabular-nums"
+                          data-design-text-token="label-md"
+                          >Suposiciones y entrevistas · 2 h (20 %)</span
+                        >
+                      </div>
+                    </div>
+
+                    <div
+                      class="rounded-DEFAULT bg-light-surface-container-low p-gutter-md flex items-center gap-gutter-sm"
+                    >
+                      <span class="material-symbols-outlined text-light-primary text-title-lg" aria-hidden="true"
+                        >quiz</span
+                      >
+                      <div class="flex flex-col">
+                        <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg"
+                          >Cuestionario Blooket</span
+                        >
+                        <span
+                          class="font-body text-label-md text-light-on-surface-variant tabular-nums"
+                          data-design-text-token="label-md"
+                          >10 preguntas de verificación</span
+                        >
+                      </div>
+                    </div>
+                  </div>
+
+                  <div
+                    class="rounded-DEFAULT bg-light-secondary-container p-gutter-md flex flex-wrap items-center justify-between gap-gutter-sm"
+                  >
+                    <div class="flex items-center gap-gutter-sm">
+                      <span
+                        class="material-symbols-outlined text-light-on-secondary-container text-title-lg"
+                        aria-hidden="true"
+                        >devices</span
+                      >
+                      <div class="flex flex-col">
+                        <span
+                          class="font-label text-label-lg text-light-on-secondary-container"
+                          data-design-text-token="label-lg"
+                          >Actividad: Prototipo PMV en Glide o Canva</span
+                        >
+                        <span
+                          class="font-body text-label-md text-light-on-secondary-container tabular-nums"
+                          data-design-text-token="label-md"
+                          >3 pantallas + prueba con 3 usuarios reales · Coevaluación 25 pts (30 %)</span
+                        >
+                      </div>
+                    </div>
+                  </div>
+
+                  <footer
+                    class="flex flex-wrap items-center justify-end gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant"
+                  >
+                    <a
+                      href="./tema-dos.html"
+                      class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm min-h-10 rounded-DEFAULT border border-light-outline-variant bg-light-surface-container-lowest text-light-primary hover:bg-light-secondary-container transition-colors duration-state-change"
+                    >
+                      <span class="font-label text-label-lg" data-design-text-token="label-lg"
+                        >Ir al Tema 2: Validación de ideas</span
+                      >
+                      <span class="material-symbols-outlined text-body-lg" aria-hidden="true">arrow_forward</span>
+                    </a>
+                  </footer>
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+
+    <script>
+      // Cambio de pestañas accesible
+      const tabs = document.querySelectorAll('[role="tab"]');
+      const panels = document.querySelectorAll('[role="tabpanel"]');
+
+      tabs.forEach((tab) => {
+        tab.addEventListener("click", () => {
+          tabs.forEach((t) => {
+            t.setAttribute("aria-selected", "false");
+            t.setAttribute("tabindex", "-1");
+            t.classList.remove("border-light-primary", "text-light-primary");
+            t.classList.add("border-transparent", "text-light-on-surface-variant");
+          });
+          panels.forEach((p) => p.setAttribute("hidden", ""));
+
+          tab.setAttribute("aria-selected", "true");
+          tab.setAttribute("tabindex", "0");
+          tab.classList.add("border-light-primary", "text-light-primary");
+          tab.classList.remove("border-transparent", "text-light-on-surface-variant");
+
+          const targetId = tab.getAttribute("aria-controls");
+          const targetPanel = document.getElementById(targetId);
+          if (targetPanel) targetPanel.removeAttribute("hidden");
+        });
+      });
+    </script>
+  </body>
+</html>

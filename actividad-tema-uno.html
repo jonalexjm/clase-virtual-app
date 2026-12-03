@@ -1,0 +1,614 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Actividad Tema 1: Lean Canvas — AulaEmprende (Web)</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config" data-stitch-original-src="0033a443ddd77bae===../../tailwind.config.js">
+      /** @type {import('tailwindcss').Config} */
+      globalThis.tailwind = globalThis.tailwind || {};
+      globalThis.tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              success: "#1B6E4B",
+              "on-success": "#FFFFFF",
+              "success-container": "#D3F4E3",
+              "on-success-container": "#0B3D28",
+              warning: "#9A5B13",
+              "on-warning": "#FFFFFF",
+              "warning-container": "#FCEAD2",
+              "on-warning-container": "#4D2B04",
+              "light-primary": "#003B42",
+              "light-on-primary": "#FFFFFF",
+              "light-primary-container": "#14535B",
+              "light-on-primary-container": "#FFFFFF",
+              "light-secondary": "#4E6265",
+              "light-on-secondary": "#FFFFFF",
+              "light-secondary-container": "#D0E7EA",
+              "light-on-secondary-container": "#1E3235",
+              "light-tertiary": "#7A4419",
+              "light-on-tertiary": "#FFFFFF",
+              "light-tertiary-container": "#FFEDE3",
+              "light-on-tertiary-container": "#4B2805",
+              "light-error": "#BA1A1A",
+              "light-on-error": "#FFFFFF",
+              "light-error-container": "#FFDAD6",
+              "light-on-error-container": "#93000A",
+              "light-background": "#F8F9FA",
+              "light-on-background": "#191C1D",
+              "light-surface": "#F8F9FA",
+              "light-surface-dim": "#D9DADA",
+              "light-surface-bright": "#FFFFFF",
+              "light-surface-container-lowest": "#FFFFFF",
+              "light-surface-container-low": "#F2F4F4",
+              "light-surface-container": "#EDEEEE",
+              "light-surface-container-high": "#E7E8E8",
+              "light-surface-container-highest": "#E1E3E3",
+              "light-on-surface": "#191C1D",
+              "light-surface-variant": "#DBE4E6",
+              "light-on-surface-variant": "#40484A",
+              "light-outline": "#70797A",
+              "light-outline-variant": "#BFC8CA",
+              "light-inverse-surface": "#2E3131",
+              "light-inverse-on-surface": "#F0F1F1",
+              "light-inverse-primary": "#97D0D9",
+            },
+            borderRadius: {
+              sm: "4px",
+              DEFAULT: "8px",
+              md: "12px",
+              lg: "16px",
+              full: "9999px",
+            },
+            spacing: {
+              "gutter-xs": "4px",
+              "gutter-sm": "8px",
+              "gutter-md": "16px",
+              "gutter-lg": "24px",
+              "gutter-xl": "32px",
+              section: "48px",
+              "page-margin": "24px",
+            },
+            fontFamily: {
+              display: ['"Crimson Pro"', "sans-serif"],
+              headline: ['"Crimson Pro"', "sans-serif"],
+              title: ['"Lato"', "sans-serif"],
+              body: ['"Lato"', "sans-serif"],
+              label: ['"Lato"', "sans-serif"],
+              mono: ['"Source Code Pro"', "monospace"],
+            },
+            fontSize: {
+              "display-lg": ["40px", { lineHeight: "46px", letterSpacing: "-0.5px", fontWeight: "700" }],
+              "display-lg-mobile": ["30px", { lineHeight: "36px", letterSpacing: "-0.25px", fontWeight: "700" }],
+              "headline-lg": ["28px", { lineHeight: "34px", letterSpacing: "-0.25px", fontWeight: "600" }],
+              "headline-md": ["22px", { lineHeight: "28px", letterSpacing: "0px", fontWeight: "600" }],
+              "title-lg": ["18px", { lineHeight: "24px", letterSpacing: "0px", fontWeight: "700" }],
+              "title-md": ["16px", { lineHeight: "22px", letterSpacing: "0px", fontWeight: "700" }],
+              "body-lg": ["16px", { lineHeight: "24px", letterSpacing: "0px", fontWeight: "400" }],
+              "body-md": ["14px", { lineHeight: "21px", letterSpacing: "0px", fontWeight: "400" }],
+              "label-lg": ["14px", { lineHeight: "20px", letterSpacing: "0.1px", fontWeight: "700" }],
+              "label-md": ["12px", { lineHeight: "16px", letterSpacing: "0.25px", fontWeight: "700" }],
+              "label-sm": ["11px", { lineHeight: "14px", letterSpacing: "0.25px", fontWeight: "600" }],
+              "mono-md": ["13px", { lineHeight: "18px", letterSpacing: "0px", fontWeight: "500" }],
+            },
+            transitionDuration: {
+              "state-change": "120ms",
+              "surface-enter": "220ms",
+              "surface-exit": "150ms",
+            },
+            transitionDelay: {
+              "state-change": "0ms",
+              "surface-enter": "0ms",
+              "surface-exit": "0ms",
+            },
+            transitionTimingFunction: {
+              "state-change": "ease-out",
+              "surface-enter": "cubic-bezier(0.2, 0, 0, 1)",
+              "surface-exit": "cubic-bezier(0.3, 0, 1, 1)",
+            },
+          },
+        },
+      };
+      if (typeof module !== "undefined") module.exports = globalThis.tailwind.config;
+    </script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@600;700&amp;family=Lato:wght@400;600;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block"
+      rel="stylesheet"
+    />
+    <style>
+      .material-symbols-outlined,
+      .material-symbols-rounded,
+      .material-symbols-sharp,
+      .material-icons {
+        display: inline-block;
+        width: 1em;
+        height: 1em;
+        line-height: 1 !important;
+        box-sizing: content-box;
+        overflow: hidden;
+        white-space: nowrap;
+        direction: ltr;
+        vertical-align: middle;
+      }
+    </style>
+  </head>
+  <body class="bg-light-surface text-light-on-surface font-body antialiased">
+    <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <!-- Barra superior del estudio -->
+      <header class="sticky top-0 z-30 bg-light-surface-container-lowest border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+          <div class="flex items-center gap-gutter-md">
+            <div
+              class="w-10 h-10 rounded-DEFAULT bg-light-primary text-light-on-primary flex items-center justify-center"
+            >
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">school</span>
+            </div>
+            <div class="flex flex-col">
+              <span class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg"
+                >AulaEmprende</span
+              >
+              <span
+                class="hidden sm:block font-body text-label-md text-light-on-surface-variant"
+                data-design-text-token="label-md"
+                >Diseño instruccional</span
+              >
+            </div>
+          </div>
+
+          <nav aria-label="Navegación principal" class="hidden md:flex items-center gap-gutter-lg">
+            <a
+              href="./index.html"
+              class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface py-gutter-xs transition-colors duration-state-change"
+              data-design-text-token="label-lg"
+              >Ruta del curso</a
+            >
+            <a
+              href="./tema-uno.html"
+              class="font-label text-label-lg text-light-primary border-b-2 border-light-primary py-gutter-xs"
+              data-design-text-token="label-lg"
+              >Tema 1</a
+            >
+            <a
+              href="./tema-dos.html"
+              class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface py-gutter-xs transition-colors duration-state-change"
+              data-design-text-token="label-lg"
+              >Tema 2</a
+            >
+            <a
+              href="../evaluacion-desktop/EvaluacionYPublicacionDesktop.html"
+              class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface py-gutter-xs transition-colors duration-state-change"
+              data-design-text-token="label-lg"
+              >Evaluación</a
+            >
+          </nav>
+
+          <div class="flex items-center gap-gutter-sm shrink-0"></div>
+        </div>
+      </header>
+
+      <main class="flex-1 max-w-7xl w-full mx-auto px-gutter-lg py-gutter-xl flex flex-col gap-gutter-xl">
+        <!-- Encabezado de la actividad -->
+        <section
+          class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center"
+        >
+          <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+            <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+              <a
+                href="./tema-uno.html"
+                class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-light-primary hover:underline"
+              >
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+                <span data-design-text-token="label-lg">Volver al Tema 1</span>
+              </a>
+              <div class="flex flex-wrap items-center gap-gutter-xs">
+                <span
+                  class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-tertiary-container text-light-on-tertiary-container font-mono text-label-md tabular-nums"
+                  data-design-text-token="label-md"
+                  >2 horas</span
+                >
+                <span
+                  class="inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-mono text-label-md tabular-nums"
+                  data-design-text-token="label-md"
+                  >30 % · Máx. 25 pts</span
+                >
+              </div>
+            </div>
+
+            <h1
+              class="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance"
+              data-design-text-token="display-lg"
+            >
+              Actividad: Modelo de negocio (Lean Canvas interactivo en Genially)
+            </h1>
+            <p
+              class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty"
+              data-design-text-token="body-lg"
+            >
+              En esta actividad diseñarás el modelo de negocio de una iniciativa de emprendimiento docente que responda
+              a una necesidad real de tu aula o de tu institución.
+            </p>
+          </div>
+
+          <div class="lg:col-span-5">
+            <img
+              src="https://lh3.googleusercontent.com/aida/ALJJyrDMq1L2eFm8zkYBUtQ1iv0ip8iALvBEwQN4QlWLXyBS8Qo3AKvv_5Ve5yNUdn-fvlbpX_2-saowqqEHT_Yz9kHoIqYOALqJZHVgPKNTY_Kqybl5xkoksIaw4MNLHTj4f11khiogcC67uG5QCi-0MKXVHTJNvGPmyWg3XA6nKyOqaY8owbssKf9HPJd5N2n9zfRL9oQL5Sn2bUVBYmg6JXsC3fkAX19TzpbXI1C_ucnAFWx9zO0W4TpaU_3ycuL3zAsst_DwRQ"
+              alt="Mesa de trabajo docente con tablero Lean Canvas, notas y computador portátil"
+              class="w-full h-64 object-cover rounded-md border border-light-outline-variant"
+              data-stitch-original-src="0deeb41dc9ce3976===../../images/course_cover_emprendimiento.jpg"
+            />
+          </div>
+        </section>
+
+        <!-- Descripción detallada + 9 bloques del Lean Canvas -->
+        <section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+          <article
+            class="lg:col-span-7 rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md"
+          >
+            <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">
+              Descripción y requisitos de entrega
+            </h2>
+            <p
+              class="font-body text-body-md text-light-on-surface-variant text-pretty"
+              data-design-text-token="body-md"
+            >
+              Construirás el lienzo en <strong>Genially</strong> (o en Canva, si prefieres su lienzo interactivo) de
+              modo que cada uno de los nueve bloques sea interactivo: al pasar el cursor o hacer clic, debe desplegarse
+              una ventana con la explicación del bloque, una evidencia (foto, dato o cita de las lecturas) y, al menos
+              en dos bloques, un audio o video corto grabado por ti.
+            </p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm">
+              <div class="rounded-DEFAULT bg-light-surface-container-low p-gutter-md flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md"
+                  >Citas y coherencia</span
+                >
+                <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md"
+                  >Lenguaje claro, mínimo dos citas APA 7 y coherencia entre problema, segmento y propuesta de
+                  valor.</span
+                >
+              </div>
+              <div class="rounded-DEFAULT bg-light-surface-container-low p-gutter-md flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md"
+                  >Entrega en Google Classroom</span
+                >
+                <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md"
+                  >Pega el enlace público de Genially o Canva con el permiso de vista activado.</span
+                >
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="lg:col-span-5 rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md"
+          >
+            <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">
+              Los 9 bloques (Anexo A)
+            </h2>
+            <ol
+              class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-xs font-body text-body-md text-light-on-surface-variant"
+            >
+              <li class="rounded-DEFAULT bg-light-surface-container-low px-gutter-md py-gutter-xs">1. Problema</li>
+              <li class="rounded-DEFAULT bg-light-surface-container-low px-gutter-md py-gutter-xs">
+                2. Segmento de usuarios
+              </li>
+              <li class="rounded-DEFAULT bg-light-surface-container-low px-gutter-md py-gutter-xs">
+                3. Propuesta de valor única
+              </li>
+              <li class="rounded-DEFAULT bg-light-surface-container-low px-gutter-md py-gutter-xs">4. Solución</li>
+              <li class="rounded-DEFAULT bg-light-surface-container-low px-gutter-md py-gutter-xs">5. Canales</li>
+              <li class="rounded-DEFAULT bg-light-surface-container-low px-gutter-md py-gutter-xs">
+                6. Sostenibilidad / ingresos
+              </li>
+              <li class="rounded-DEFAULT bg-light-surface-container-low px-gutter-md py-gutter-xs">
+                7. Estructura de costos
+              </li>
+              <li class="rounded-DEFAULT bg-light-surface-container-low px-gutter-md py-gutter-xs">
+                8. Métricas clave
+              </li>
+              <li class="rounded-DEFAULT bg-light-surface-container-low px-gutter-md py-gutter-xs sm:col-span-2">
+                9. Ventaja diferencial
+              </li>
+            </ol>
+          </article>
+        </section>
+
+        <!-- Rúbrica de coevaluación — Tabla 3 -->
+        <section
+          class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-xl flex flex-col gap-gutter-lg"
+        >
+          <header class="flex flex-wrap items-center justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <h2 class="font-headline text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">
+                Rúbrica de coevaluación (Tabla 3)
+              </h2>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                Generada con MagicSchool AI. Cada criterio se valora con 5, 3 o 1 puntos para un máximo de 25 puntos.
+                Selecciona un nivel por fila para calcular el puntaje.
+              </p>
+            </div>
+            <div
+              class="rounded-md bg-light-secondary-container px-gutter-lg py-gutter-sm flex items-center gap-gutter-sm"
+            >
+              <span class="font-label text-label-md text-light-on-secondary-container" data-design-text-token="label-md"
+                >Puntaje total:</span
+              >
+              <span
+                id="rubric-total"
+                class="font-mono text-headline-md text-light-on-secondary-container tabular-nums"
+                data-design-text-token="headline-md"
+                >0 / 25</span
+              >
+            </div>
+          </header>
+
+          <div class="overflow-x-auto">
+            <table class="w-full border-collapse text-left">
+              <thead>
+                <tr class="border-b border-light-outline-variant bg-light-surface-container-low">
+                  <th
+                    class="p-gutter-md font-label text-label-lg text-light-on-surface"
+                    data-design-text-token="label-lg"
+                  >
+                    Criterio
+                  </th>
+                  <th
+                    class="p-gutter-md font-label text-label-lg text-on-success-container bg-success-container"
+                    data-design-text-token="label-lg"
+                  >
+                    Logrado (5)
+                  </th>
+                  <th
+                    class="p-gutter-md font-label text-label-lg text-on-warning-container bg-warning-container"
+                    data-design-text-token="label-lg"
+                  >
+                    En proceso (3)
+                  </th>
+                  <th
+                    class="p-gutter-md font-label text-label-lg text-light-on-error-container bg-light-error-container"
+                    data-design-text-token="label-lg"
+                  >
+                    Por mejorar (1)
+                  </th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-light-outline-variant">
+                <tr data-row="1">
+                  <td class="p-gutter-md align-top font-title text-title-md text-light-on-surface">
+                    Problema y usuarios
+                  </td>
+                  <td class="p-gutter-md align-top">
+                    <button
+                      type="button"
+                      data-score="5"
+                      class="rubric-cell w-full text-left p-gutter-sm rounded-DEFAULT border border-transparent hover:border-light-primary font-body text-body-md text-light-on-surface-variant transition-colors duration-state-change"
+                    >
+                      Describe una necesidad real y específica del aula o la institución, y define con claridad quiénes
+                      son los usuarios afectados.
+                    </button>
+                  </td>
+                  <td class="p-gutter-md align-top">
+                    <button
+                      type="button"
+                      data-score="3"
+                      class="rubric-cell w-full text-left p-gutter-sm rounded-DEFAULT border border-transparent hover:border-light-primary font-body text-body-md text-light-on-surface-variant transition-colors duration-state-change"
+                    >
+                      Identifica una necesidad del aula o la institución, pero la descripción es general o el segmento
+                      de usuarios no queda claramente delimitado.
+                    </button>
+                  </td>
+                  <td class="p-gutter-md align-top">
+                    <button
+                      type="button"
+                      data-score="1"
+                      class="rubric-cell w-full text-left p-gutter-sm rounded-DEFAULT border border-transparent hover:border-light-primary font-body text-body-md text-light-on-surface-variant transition-colors duration-state-change"
+                    >
+                      Presenta un problema poco claro, sin conexión evidente con una necesidad real, o no identifica a
+                      los usuarios.
+                    </button>
+                  </td>
+                </tr>
+                <tr data-row="2">
+                  <td class="p-gutter-md align-top font-title text-title-md text-light-on-surface">
+                    Nueve bloques y coherencia
+                  </td>
+                  <td class="p-gutter-md align-top">
+                    <button
+                      type="button"
+                      data-score="5"
+                      class="rubric-cell w-full text-left p-gutter-sm rounded-DEFAULT border border-transparent hover:border-light-primary font-body text-body-md text-light-on-surface-variant transition-colors duration-state-change"
+                    >
+                      Incluye los nueve bloques del Lean Canvas y explica cada uno con información pertinente; las
+                      relaciones entre problema, usuarios, propuesta de valor, solución y sostenibilidad son coherentes.
+                    </button>
+                  </td>
+                  <td class="p-gutter-md align-top">
+                    <button
+                      type="button"
+                      data-score="3"
+                      class="rubric-cell w-full text-left p-gutter-sm rounded-DEFAULT border border-transparent hover:border-light-primary font-body text-body-md text-light-on-surface-variant transition-colors duration-state-change"
+                    >
+                      Incluye la mayoría de los bloques, pero uno o más están incompletos; algunas relaciones entre la
+                      necesidad, la solución y la sostenibilidad requieren mayor explicación.
+                    </button>
+                  </td>
+                  <td class="p-gutter-md align-top">
+                    <button
+                      type="button"
+                      data-score="1"
+                      class="rubric-cell w-full text-left p-gutter-sm rounded-DEFAULT border border-transparent hover:border-light-primary font-body text-body-md text-light-on-surface-variant transition-colors duration-state-change"
+                    >
+                      Omite varios bloques o presenta información insuficiente; los componentes no muestran cómo la
+                      iniciativa responde al problema identificado.
+                    </button>
+                  </td>
+                </tr>
+                <tr data-row="3">
+                  <td class="p-gutter-md align-top font-title text-title-md text-light-on-surface">
+                    Interactividad e innovación
+                  </td>
+                  <td class="p-gutter-md align-top">
+                    <button
+                      type="button"
+                      data-score="5"
+                      class="rubric-cell w-full text-left p-gutter-sm rounded-DEFAULT border border-transparent hover:border-light-primary font-body text-body-md text-light-on-surface-variant transition-colors duration-state-change"
+                    >
+                      Presenta en Genially los nueve bloques con ventanas que incluyen explicación y evidencia; al menos
+                      dos bloques incorporan audio o video propio, y la navegación facilita comprender la propuesta.
+                    </button>
+                  </td>
+                  <td class="p-gutter-md align-top">
+                    <button
+                      type="button"
+                      data-score="3"
+                      class="rubric-cell w-full text-left p-gutter-sm rounded-DEFAULT border border-transparent hover:border-light-primary font-body text-body-md text-light-on-surface-variant transition-colors duration-state-change"
+                    >
+                      Presenta los bloques en Genially, pero algunas ventanas carecen de explicación o evidencia, la
+                      navegación es poco clara o solo uno de los bloques incluye audio o video propio.
+                    </button>
+                  </td>
+                  <td class="p-gutter-md align-top">
+                    <button
+                      type="button"
+                      data-score="1"
+                      class="rubric-cell w-full text-left p-gutter-sm rounded-DEFAULT border border-transparent hover:border-light-primary font-body text-body-md text-light-on-surface-variant transition-colors duration-state-change"
+                    >
+                      La presentación ofrece poca interacción; varios bloques no despliegan explicación y evidencia, no
+                      incluye audio o video propio en dos bloques, o resulta difícil de recorrer.
+                    </button>
+                  </td>
+                </tr>
+                <tr data-row="4">
+                  <td class="p-gutter-md align-top font-title text-title-md text-light-on-surface">
+                    Lecturas y referencias APA 7
+                  </td>
+                  <td class="p-gutter-md align-top">
+                    <button
+                      type="button"
+                      data-score="5"
+                      class="rubric-cell w-full text-left p-gutter-sm rounded-DEFAULT border border-transparent hover:border-light-primary font-body text-body-md text-light-on-surface-variant transition-colors duration-state-change"
+                    >
+                      Sustenta la propuesta con al menos dos lecturas del tema y presenta sus citas y referencias con
+                      formato APA 7 reconocible y consistente.
+                    </button>
+                  </td>
+                  <td class="p-gutter-md align-top">
+                    <button
+                      type="button"
+                      data-score="3"
+                      class="rubric-cell w-full text-left p-gutter-sm rounded-DEFAULT border border-transparent hover:border-light-primary font-body text-body-md text-light-on-surface-variant transition-colors duration-state-change"
+                    >
+                      Incluye dos lecturas, pero el vínculo con la propuesta es limitado o las citas y referencias
+                      presentan errores de formato APA 7.
+                    </button>
+                  </td>
+                  <td class="p-gutter-md align-top">
+                    <button
+                      type="button"
+                      data-score="1"
+                      class="rubric-cell w-full text-left p-gutter-sm rounded-DEFAULT border border-transparent hover:border-light-primary font-body text-body-md text-light-on-surface-variant transition-colors duration-state-change"
+                    >
+                      Incluye menos de dos lecturas del tema, no las relaciona con la propuesta o no presenta citas y
+                      referencias identificables.
+                    </button>
+                  </td>
+                </tr>
+                <tr data-row="5">
+                  <td class="p-gutter-md align-top font-title text-title-md text-light-on-surface">Entrega y acceso</td>
+                  <td class="p-gutter-md align-top">
+                    <button
+                      type="button"
+                      data-score="5"
+                      class="rubric-cell w-full text-left p-gutter-sm rounded-DEFAULT border border-transparent hover:border-light-primary font-body text-body-md text-light-on-surface-variant transition-colors duration-state-change"
+                    >
+                      Comparte el enlace público de Genially por Google Classroom; el enlace abre correctamente y
+                      permite ver la presentación.
+                    </button>
+                  </td>
+                  <td class="p-gutter-md align-top">
+                    <button
+                      type="button"
+                      data-score="3"
+                      class="rubric-cell w-full text-left p-gutter-sm rounded-DEFAULT border border-transparent hover:border-light-primary font-body text-body-md text-light-on-surface-variant transition-colors duration-state-change"
+                    >
+                      Comparte el enlace por Google Classroom, pero requiere corregir permisos o resolver una dificultad
+                      de acceso para poder ver la presentación.
+                    </button>
+                  </td>
+                  <td class="p-gutter-md align-top">
+                    <button
+                      type="button"
+                      data-score="1"
+                      class="rubric-cell w-full text-left p-gutter-sm rounded-DEFAULT border border-transparent hover:border-light-primary font-body text-body-md text-light-on-surface-variant transition-colors duration-state-change"
+                    >
+                      No entrega el enlace por Google Classroom, el enlace no funciona o los permisos impiden acceder a
+                      la presentación.
+                    </button>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div
+            class="flex flex-wrap items-center justify-end gap-gutter-sm pt-gutter-md border-t border-light-outline-variant"
+          >
+            <a
+              href="https://drive.google.com/file/d/1l5epPuzEwQr_m6MShsHPv6oLFAkmXCrH/view?usp=drive_link"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm min-h-11 rounded-DEFAULT border border-light-outline-variant bg-light-surface-container-lowest text-light-primary hover:bg-light-secondary-container transition-colors duration-state-change"
+            >
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">download</span>
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Descargar rúbrica</span>
+            </a>
+
+            <a
+              href="https://drive.google.com/drive/my-drive"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center justify-center gap-gutter-xs px-gutter-lg py-gutter-sm min-h-11 rounded-DEFAULT bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change"
+            >
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">cloud_upload</span>
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Subir rúbrica al Drive</span>
+            </a>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script>
+      const scores = {};
+      const totalEl = document.getElementById("rubric-total");
+      document.querySelectorAll("tr[data-row]").forEach((row) => {
+        const rowId = row.getAttribute("data-row");
+        const cells = row.querySelectorAll(".rubric-cell");
+        cells.forEach((btn) => {
+          btn.addEventListener("click", () => {
+            cells.forEach((c) => {
+              c.classList.remove(
+                "bg-light-secondary-container",
+                "text-light-on-secondary-container",
+                "border-light-primary",
+              );
+              c.classList.add("border-transparent");
+            });
+            btn.classList.add(
+              "bg-light-secondary-container",
+              "text-light-on-secondary-container",
+              "border-light-primary",
+            );
+            btn.classList.remove("border-transparent");
+            scores[rowId] = Number(btn.getAttribute("data-score"));
+            const sum = Object.values(scores).reduce((a, b) => a + b, 0);
+            if (totalEl) totalEl.textContent = `${sum} / 25`;
+          });
+        });
+      });
+    </script>
+  </body>
+</html>
